@@ -7,15 +7,14 @@ import { http } from '../utils/http.js';
 
 function normalizeCity(city) {
   return city
-    .toLowerCase()
+    .toLocaleLowerCase('tr-TR')
     .trim()
     .replace(/ı/g, 'i')
     .replace(/ş/g, 's')
     .replace(/ğ/g, 'g')
     .replace(/ü/g, 'u')
     .replace(/ö/g, 'o')
-    .replace(/ç/g, 'c')
-    .replace(/İ/g, 'i');
+    .replace(/ç/g, 'c');
 }
 
 function findTurkishCity(input) {
